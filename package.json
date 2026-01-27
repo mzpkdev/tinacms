@@ -16,7 +16,7 @@
     "tailwindcss": "^3.4.10"
   },
   "dependencies": {
-    "@tinacms/cli": "^1.10.2",
+    "@tinacms/cli": "^2.1.2",
     "@tinacms/datalayer": "^1.0.1",
     "ioredis": "^5.7.0",
     "mongodb-level": "^0.0.4",
